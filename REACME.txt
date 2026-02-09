@@ -1,0 +1,22 @@
+# WhatsApp + ChatGPT Bot
+
+## 🚀 Instrucciones
+
+1. Instala dependencias:
+   ```
+   npm install
+   ```
+
+2. Agrega tu clave de API en `bot.js`:
+   ```js
+   apiKey: 'AQUI_TU_API_KEY'
+   ```
+
+3. Ejecuta el bot:
+   ```
+   node bot.js
+   ```
+
+4. Escanea el QR que aparecerá con tu celular desde WhatsApp Web.
+
+¡Listo! Tu bot ya estará respondiendo con ChatGPT.
